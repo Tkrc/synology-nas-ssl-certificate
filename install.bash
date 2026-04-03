@@ -12,7 +12,7 @@ ACME_SCRIPT_DOWNLOAD_URL_TEMPLATE='https://github.com/acmesh-official/acme.sh/ar
 CERTIFICATE_CONFIG_FILE=account.conf
 SYNOLOGY_CERTIFICATE_PATH='/var/services/homes/certificate/.acme.sh'
 TEMP_DIR='/tmp'
-UNZIP_COMMAND='7zz'
+UNZIP_COMMAND='7z'
 
 # Functions
 print_error() {
